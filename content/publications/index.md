@@ -17,7 +17,7 @@ Thormann, T.F., Michelini, M. (2026): An Evolutionary Model of Morality as Exter
 [Download PDF](/thormann_michelini_2026_externalization.pdf)
 
 ------------------
-## Mechanistic Interpretability
+## Deception Detection for LLMs
 
 Thormann, T.F. (Under Review): Probing the Limits of the Lie Detector Approach to LLM Deception.
 [https://doi.org/10.48550/arXiv.2603.10003](https://doi.org/10.48550/arXiv.2603.10003).
